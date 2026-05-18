@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SQL Practice Tracker</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <header>
+            <h1>SQL Practice Tracker</h1>
+            <p>My journey of learning SQL for IT Internship</p>
+        </header>
+
+        <section class="card">
+            <h2>Day 1: SELECT & WHERE</h2>
+            <p><strong>What I learned:</strong> How to get data from a table using conditions.</p>
+            
+            <div class="code-box">
+                <pre>
+SELECT name, age 
+FROM students 
+WHERE age > 18;
+                </pre>
+            </div>
+            <p class="note">Output: Shows name and age of students older than 18.</p>
+        </section>
+
+        <section class="card">
+            <h2>Day 2: INSERT & UPDATE</h2>
+            <p><strong>What I learned:</strong> How to add and update records in a table.</p>
+            
+            <div class="code-box">
+                <pre>
+INSERT INTO employees (name, role) 
+VALUES ('Ali', 'Intern');
+
+UPDATE employees 
+SET role = 'Junior IT' 
+WHERE name = 'Ali';
+                </pre>
+            </div>
+            <p class="note">Output: Added a new employee and updated their role.</p>
+        </section>
+
+        <section class="card">
+            <h2>Day 3: JOIN & ORDER BY</h2>
+            <p><strong>What I learned:</strong> Combine data from 2 tables and sort results.</p>
+            
+            <div class="code-box">
+                <pre>
+SELECT e.name, d.dept_name 
+FROM employees e
+JOIN departments d ON e.dept_id = d.id
+ORDER BY e.name ASC;
+                </pre>
+            </div>
+            <p class="note">Output: Shows employee names with their department, sorted A-Z.</p>
+        </section>
+
+        <footer>
+            <p>Built by Ali | <a href="https://github.com">View on GitHub</a></p>
+        </footer>
+    </div>
+
+</body>
+</html>
